@@ -37,7 +37,7 @@ export default function HeaderSplit() {
           <span className="flex items-center gap-2"><i className="fa-solid fa-envelope"></i> info@kider.edu.np</span>
         </div>
         <div className="flex items-center gap-4">
-          <span className="bg-white/20 px-3 py-0.5 rounded-full text-[11px]">Admissions Open for 2026!</span>
+          <span className="bg-white/20   px-3 py-0.5 rounded-full text-[11px]">Admissions Open for 2026!</span>
         </div>
       </div>
 
