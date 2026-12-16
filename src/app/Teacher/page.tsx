@@ -52,7 +52,7 @@ export default function Teacher() {
                 />
               </div>
               <p className="text-center font-extrabold text-xs text-slate-700 mt-4 font-mono uppercase tracking-wider">
-                ✦ Join Our Educator Family
+                 Join Our Educator Family
               </p>
             </m.div>
 

@@ -98,11 +98,11 @@ export default function Footer() {
               </div>
               <div className="flex items-center gap-3">
                 <Phone className="w-5 h-5 text-[#FE5D37] shrink-0" />
-                <span>+1 234 567 890</span>
+                <span>+977 123456789</span>
               </div>
               <div className="flex items-center gap-3">
                 <Mail className="w-5 h-5 text-[#FE5D37] shrink-0" />
-                <span>info@kiderpreschool.com</span>
+                <span>info@kider.edu.np</span>
               </div>
             </div>
 

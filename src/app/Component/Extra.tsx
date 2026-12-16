@@ -71,14 +71,14 @@ export default function Extra() {
                 <div className="relative w-11 h-11 rounded-xl overflow-hidden border border-slate-200">
                   <Image
                     src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&q=80&w=200"
-                    alt="John Doe - School Director"
+                    alt="Arthur Pendelton - School Director"
                     fill
                     sizes="44px"
                     className="object-cover"
                   />
                 </div>
                 <div>
-                  <p className="text-xs font-black text-slate-900">John Doe</p>
+                  <p className="text-xs font-black text-slate-900">Arthur Pendelton</p>
                   <p className="text-[11px] font-medium text-slate-500">School Director</p>
                 </div>
               </div>
@@ -108,7 +108,7 @@ export default function Extra() {
                 />
               </div>
               <p className="text-center font-extrabold text-xs text-slate-700 mt-3 font-mono uppercase tracking-wider">
-                ✦ Music & Storytime
+                 Music & Storytime
               </p>
             </m.div>
 
@@ -128,7 +128,7 @@ export default function Extra() {
                 />
               </div>
               <p className="text-center font-extrabold text-xs text-slate-700 mt-3 font-mono uppercase tracking-wider">
-                ✦ Outdoor Play Day
+                 Outdoor Play Day
               </p>
             </m.div>
 
@@ -138,7 +138,7 @@ export default function Extra() {
               className="absolute bottom-0 right-4 sm:right-8 bg-amber-300 text-amber-950 p-4 rounded-2xl shadow-lg border border-amber-400 -rotate-6 z-30 max-w-42.5"
             >
               <p className="text-[11px] font-black leading-tight">
-                &quot;Learning through play, growing through culture.&quot;
+                "Learning through play, growing through culture."
               </p>
               <span className="text-[9px] font-bold opacity-75 mt-1 block">— Preschool Mindset</span>
             </m.div>

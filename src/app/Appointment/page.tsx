@@ -54,7 +54,7 @@ export default function Appointment() {
                         id="guardianName"
                         name="guardianName"
                         type="text"
-                        placeholder="John Doe"
+                        placeholder="Aarav Sharma"
                         className="w-full pl-12 pr-4 py-3.5 rounded-2xl bg-white text-slate-800 outline-none border border-slate-200/80 focus:border-[#FE5D37] focus:ring-4 focus:ring-[#FE5D37]/10 transition-colors text-sm font-medium"
                       />
                     </div>
@@ -94,7 +94,7 @@ export default function Appointment() {
                         id="childName"
                         name="childName"
                         type="text"
-                        placeholder="Alex Doe"
+                        placeholder="Sarah Sharma"
                         className="w-full pl-12 pr-4 py-3.5 rounded-2xl bg-white text-slate-800 outline-none border border-slate-200/80 focus:border-[#FE5D37] focus:ring-4 focus:ring-[#FE5D37]/10 transition-colors text-sm font-medium"
                       />
                     </div>
