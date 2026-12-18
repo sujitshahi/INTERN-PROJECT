@@ -103,7 +103,7 @@ export default function Appointment() {
                   <div>
                     <label
                       htmlFor="childAge"
-                      className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-2"
+                      className="block   text-xs font-bold text-slate-700 uppercase tracking-wider mb-2"
                     >
                       Child Age
                     </label>
